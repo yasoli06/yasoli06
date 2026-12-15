@@ -5,14 +5,22 @@ Welcome to my GitHub profile! Here, you’ll find projects I’m working on, ski
 
 ## 🚀 About Me
 
-I am a Junior Fullstack Developer passionate about learning and creating efficient digital solutions. On the frontend, I work with HTML, CSS, and Vue.js, while on the backend, I have experience with C, C++, Java, and MySQL databases.
-
-Since starting my programming journey in 2023, I have been building a strong foundation in software development, tackling challenges that help me grow. I enjoy learning new technologies and staying active through sports,
+I'm a Full-Stack Developer currently working with React, Next.js, and MySQL, focused on building modern, scalable, and user-friendly web applications.
 
 
-## 🛠️ Technologies & Tools
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,java,vue,c,bootstrap,firebase,git,github,mysql,nodejs,postman,py,spring,supabase,tailwind,vercel,vim)](https://skillicons.dev)
+### Current Tech Stack
 
+[![My Skills](https://skillicons.dev/icons?i=react,nextjs,js,html,css,mysql)](https://skillicons.dev)
+
+### Other Technologies
+
+[![My Skills](https://skillicons.dev/icons?i=java,spring,vue,nodejs,py,c,bootstrap,tailwind,firebase,supabase)](https://skillicons.dev)
+
+### Development Tools
+
+[![My Skills](https://skillicons.dev/icons?i=git,github,postman,vercel,vim)](https://skillicons.dev)
+
+## 🌱 Currently Exploring
 
 ## 🌍 Connect with Me
 
